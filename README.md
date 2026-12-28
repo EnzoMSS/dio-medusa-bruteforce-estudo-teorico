@@ -47,7 +47,7 @@ Em um cenário prático controlado, o laboratório recomendado pelo desafio util
 | :--- | :--- | :--- | :--- | :--- |
 | **Força bruta clássica** | Muitas senhas para 1 (ou poucas) contas | Alta cobertura em alvos específicos | Travada facilmente por *lockout* ou *rate limit* | Pico concentrado de falhas no mesmo username |
 | ***Password spraying*** | Poucas senhas comuns em várias contas | Evita estourar limite de falha por conta | Exige base grande de usuários válidos | Falhas horizontais espaçadas em várias contas |
-| ***Credential stuffing*** | Pares usuario:senha vazados de terceiros | Explora reutilização real de senhas | Requer rotação de IP/ASN e triagem | Múltiplas origens com taxa anômala de acertos |
+| ***Credential stuffing*** | Pares usuario: senhas vazadas de terceiros | Explora reutilização real de senhas | Requer rotação de IP/ASN e triagem | Múltiplas origens com taxa anômala de acertos |
 
 - **Entropia e histórico:** senhas curtas, padrões de teclado ou credenciais já vazadas caem primeiro.
 - **Custo computacional:** *hashes* lentos (ex.: Argon2id ou bcrypt) reduzem testes *offline*; *endpoints* remotos sofrem com latência e *throttling*.
